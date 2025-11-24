@@ -5,11 +5,11 @@
 ## 1. Cover Page
 - **Title:** MoneyManager – Personal Expense Tracking Application  
 
-- **Developed By:** UTKARSH GUPTA , 24BSA10214 
+- **Developed By:** AAMIR ALI 24BCE11246 
  
 - **Course: Programming in Java CSE2006
 
-- **Faculty: Dr. Manorma Chouhan
+- **Faculty: Dr.Baseera
 
 - **Submission Date: 25/11/25
 
